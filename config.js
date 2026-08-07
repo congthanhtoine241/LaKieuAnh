@@ -1,0 +1,20 @@
+const CONFIG = {
+    introTitle: 'Ku chị à',
+    introDesc: `Sinh nhật đến gõ cửa rồi, 
+    Chúc chị tuổi mới cười tươi mỗi ngày, 
+    Tiền vô chẳng kịp đếm tay, 
+    Tình yêu đã có thì thôi, 
+    Có rồi đòi hỏi thêm nhiều làm chi...😌`,
+    btnIntro: 'nhấn đây nè🙋',
+    title: 'Còn nữa nè tiếp không ku chị',
+    desc: '',
+    btnYes: 'Vẫn cứ là phải oke',
+    btnNo: 'Không, em Thành à :3',
+    question: '',
+    btnReply: '',
+    reply: '',
+    mess: '',
+    messDesc: '',
+    btnAccept: '',
+    messLink: ''
+}
